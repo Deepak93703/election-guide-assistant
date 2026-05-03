@@ -1,0 +1,36 @@
+.loading-screen {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.loading-screen__icon {
+  width: 80px;
+  height: 80px;
+  background: var(--gradient-primary);
+  border-radius: var(--radius-xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: var(--shadow-glow);
+}
+
+.loading-screen__dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.loading-screen__dots span {
+  width: 10px;
+  height: 10px;
+  background: var(--primary-400);
+  border-radius: 50%;
+  animation: bounce-subtle 1.2s ease-in-out infinite;
+}
+
+.loading-screen__dots span:nth-child(2) { animation-delay: 0.2s; }
+.loading-screen__dots span:nth-child(3) { animation-delay: 0.4s; }
